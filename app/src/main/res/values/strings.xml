@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">系统检查器</string>
+    <string name="refresh">刷新</string>
+    <string name="subtitle_loading">正在读取…</string>
+    <string name="subtitle_loaded">读取于 %1$s</string>
+    <string name="subtitle_load_failed">读取失败</string>
+</resources>
